@@ -178,11 +178,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795644472,
-        "narHash": "sha256-IEDt8h2mZQS6GV0h2xBmBclHH0KaJfw2MWz8j2E/+To=",
+        "lastModified": 1795885715,
+        "narHash": "sha256-0GCFO7JYbMf5D8qUguZx11ucYGrBxhkK0iYnMttb474=",
         "owner": "0xErwin1",
         "repo": "gentle-ai-nix",
-        "rev": "a92389678522e25a92415519ec0e63ee95c9f9e5",
+        "rev": "b519d4089902ec2c27cff7a5d41bf190aed739e3",
         "type": "github"
       },
       "original": {
