@@ -90,9 +90,5 @@
         # fi
       '';
     };
-
-    home.packages = with pkgs; [
-      eza
-    ];
   };
 }

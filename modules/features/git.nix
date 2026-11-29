@@ -48,7 +48,7 @@
     };
 
     home.shellAliases = {
-      gs = "git status";
+      gis = "git status";
       ga = "git add";
       gaa = "git add .";
       gc = "git commit";

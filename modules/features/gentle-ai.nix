@@ -30,6 +30,10 @@
         persona = "Gentleman";
         # sdd.mode = "single";
       };
+
+      home.shellAliases = {
+        gs = "gentle-shell";
+      };
     };
   };
 }

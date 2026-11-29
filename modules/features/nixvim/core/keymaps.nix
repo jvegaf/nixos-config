@@ -397,5 +397,11 @@
       key = "p";
       mode = "v";
     }
+    {
+      action = "<cmd>LazyGit<CR>";
+      key = "<leader>gg";
+      mode = "n";
+      options.desc = "LazyGit";
+    }
   ];
 }
