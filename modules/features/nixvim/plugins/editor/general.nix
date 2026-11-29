@@ -22,5 +22,6 @@
     lazygit.enable = true;
     nvim-ufo.enable = true;
     smear-cursor.enable = true;
+    vim-bbye.enable = true;
   };
 }

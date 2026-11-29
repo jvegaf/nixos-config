@@ -372,10 +372,9 @@
       options.silent = true;
     }
     {
-      action = "<cmd>bdelete<CR>";
-      key = "Q";
+      action = "<cmd>Bdelete<CR>";
+      key = "q";
       mode = "n";
-      options.silent = true;
     }
     {
       action = "V";
