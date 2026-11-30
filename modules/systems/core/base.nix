@@ -19,6 +19,7 @@
           "th3g3ntl3man"
           "@wheel"
         ];
+        substituters = [ "https://hyprland.cachix.org" ];
         trusted-substituters = [
           "https://cache.nixos.org"
           "https://nix-community.cachix.org"
